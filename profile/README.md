@@ -4,7 +4,7 @@
 
 19 ans d'expérience, dont 7 ans en Data Engineering. Pipelines d'ingestion, de transformation et de restitution (Data Lake, Spark, Kafka, batch et streaming). Tech Lead sur des programmes stratégiques : gouvernance, performance, observabilité, sécurité, CI/CD et exploitation.
 
-➡️ **[Voir mon profil complet](https://shanniit.github.io/index.html)**
+➡️ **[Voir mon profil complet](https://shanniit.github.io)**
 
 ## Stack
 
